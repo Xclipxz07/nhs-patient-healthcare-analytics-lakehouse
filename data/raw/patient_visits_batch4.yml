@@ -1,0 +1,2251 @@
+visits:
+- admission_flag: 1
+  department: A&E
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-210232125
+  region: Birmingham
+  timestamp: '2026-08-12T04:46:18Z'
+  trust_id: trust-003
+  visit_id: vst-354401c0
+  waiting_time_minutes: 335
+- admission_flag: 1
+  department: General_Surgery
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-769715483
+  region: Leeds
+  timestamp: '2026-08-12T12:28:18Z'
+  trust_id: trust-005
+  visit_id: vst-ba1f5820
+  waiting_time_minutes: 69
+- admission_flag: 1
+  department: A&E
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-930120829
+  region: Leeds
+  timestamp: '2026-08-12T13:51:18Z'
+  trust_id: trust-005
+  visit_id: vst-3d56525a
+  waiting_time_minutes: 288
+- admission_flag: 1
+  department: Oncology
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-283945167
+  region: Glasgow
+  timestamp: '2026-08-12T13:51:18Z'
+  trust_id: trust-004
+  visit_id: vst-515e366a
+  waiting_time_minutes: 157
+- admission_flag: 0
+  department: Pediatrics
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-604232624
+  region: Birmingham
+  timestamp: '2026-08-12T14:15:18Z'
+  trust_id: trust-003
+  visit_id: vst-a8a7d51c
+  waiting_time_minutes: 28
+- admission_flag: 1
+  department: Pediatrics
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-955146519
+  region: London
+  timestamp: '2026-08-12T02:38:18Z'
+  trust_id: trust-001
+  visit_id: vst-146c20a3
+  waiting_time_minutes: 68
+- admission_flag: 1
+  department: Oncology
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-101050918
+  region: Bristol
+  timestamp: '2026-08-12T13:08:18Z'
+  trust_id: trust-006
+  visit_id: vst-65926c4a
+  waiting_time_minutes: 300
+- admission_flag: 0
+  department: A&E
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-591898373
+  region: Manchester
+  timestamp: '2026-08-12T15:31:18Z'
+  trust_id: trust-002
+  visit_id: vst-a3732b07
+  waiting_time_minutes: 138
+- admission_flag: 0
+  department: General_Surgery
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-609231668
+  region: London
+  timestamp: '2026-08-12T16:26:18Z'
+  trust_id: trust-001
+  visit_id: vst-efa949f3
+  waiting_time_minutes: 50
+- admission_flag: 0
+  department: Orthopedics
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-383588602
+  region: Leeds
+  timestamp: '2026-08-12T18:46:18Z'
+  trust_id: trust-005
+  visit_id: vst-7e9f7005
+  waiting_time_minutes: 301
+- admission_flag: 1
+  department: A&E
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-491286252
+  region: Leeds
+  timestamp: '2026-08-12T10:12:18Z'
+  trust_id: trust-005
+  visit_id: vst-8c0a568f
+  waiting_time_minutes: 46
+- admission_flag: 1
+  department: Oncology
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-208931905
+  region: Bristol
+  timestamp: '2026-08-12T22:32:18Z'
+  trust_id: trust-006
+  visit_id: vst-956e392e
+  waiting_time_minutes: 208
+- admission_flag: 1
+  department: Pediatrics
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-591510035
+  region: London
+  timestamp: '2026-08-12T17:42:18Z'
+  trust_id: trust-001
+  visit_id: vst-0c8c912a
+  waiting_time_minutes: 340
+- admission_flag: 0
+  department: Cardiology
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-508079173
+  region: Bristol
+  timestamp: '2026-08-12T13:58:18Z'
+  trust_id: trust-006
+  visit_id: vst-d7534d0e
+  waiting_time_minutes: 211
+- admission_flag: 0
+  department: Pediatrics
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-870737844
+  region: London
+  timestamp: '2026-08-12T15:30:18Z'
+  trust_id: trust-001
+  visit_id: vst-62ad466a
+  waiting_time_minutes: 155
+- admission_flag: 1
+  department: Cardiology
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-241916794
+  region: Manchester
+  timestamp: '2026-08-12T15:21:18Z'
+  trust_id: trust-002
+  visit_id: vst-e18d0c8d
+  waiting_time_minutes: 106
+- admission_flag: 1
+  department: Oncology
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-999795414
+  region: Bristol
+  timestamp: '2026-08-12T21:37:18Z'
+  trust_id: trust-006
+  visit_id: vst-c68dd0e3
+  waiting_time_minutes: 294
+- admission_flag: 1
+  department: A&E
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-777815020
+  region: Birmingham
+  timestamp: '2026-08-11T23:38:18Z'
+  trust_id: trust-003
+  visit_id: vst-58471512
+  waiting_time_minutes: 26
+- admission_flag: 1
+  department: Oncology
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-168896907
+  region: London
+  timestamp: '2026-08-12T05:23:18Z'
+  trust_id: trust-001
+  visit_id: vst-e3f01f17
+  waiting_time_minutes: 161
+- admission_flag: 1
+  department: A&E
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-803379527
+  region: Leeds
+  timestamp: '2026-08-12T10:30:18Z'
+  trust_id: trust-005
+  visit_id: vst-f0ad50a6
+  waiting_time_minutes: 115
+- admission_flag: 0
+  department: A&E
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-797407254
+  region: London
+  timestamp: '2026-08-12T10:10:18Z'
+  trust_id: trust-001
+  visit_id: vst-4916a8e2
+  waiting_time_minutes: 164
+- admission_flag: 1
+  department: A&E
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-705499169
+  region: Bristol
+  timestamp: '2026-08-12T05:30:18Z'
+  trust_id: trust-006
+  visit_id: vst-18febd63
+  waiting_time_minutes: 160
+- admission_flag: 0
+  department: Cardiology
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-875810618
+  region: Bristol
+  timestamp: '2026-08-12T05:11:18Z'
+  trust_id: trust-006
+  visit_id: vst-85213286
+  waiting_time_minutes: 86
+- admission_flag: 0
+  department: Pediatrics
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-155280828
+  region: Glasgow
+  timestamp: '2026-08-12T20:13:18Z'
+  trust_id: trust-004
+  visit_id: vst-14f0a5d8
+  waiting_time_minutes: 344
+- admission_flag: 0
+  department: Oncology
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-136795960
+  region: London
+  timestamp: '2026-08-12T10:17:18Z'
+  trust_id: trust-001
+  visit_id: vst-32ac189e
+  waiting_time_minutes: 182
+- admission_flag: 1
+  department: General_Surgery
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-232741472
+  region: London
+  timestamp: '2026-08-12T22:25:18Z'
+  trust_id: trust-001
+  visit_id: vst-0d55e30c
+  waiting_time_minutes: 223
+- admission_flag: 0
+  department: Pediatrics
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-158300369
+  region: London
+  timestamp: '2026-08-11T23:18:18Z'
+  trust_id: trust-001
+  visit_id: vst-80927265
+  waiting_time_minutes: 249
+- admission_flag: 0
+  department: A&E
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-626590274
+  region: Leeds
+  timestamp: '2026-08-12T13:31:18Z'
+  trust_id: trust-005
+  visit_id: vst-54dfd3dc
+  waiting_time_minutes: 317
+- admission_flag: 0
+  department: Cardiology
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-602391830
+  region: London
+  timestamp: '2026-08-12T12:17:18Z'
+  trust_id: trust-001
+  visit_id: vst-91ca1168
+  waiting_time_minutes: 19
+- admission_flag: 1
+  department: A&E
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-712109253
+  region: London
+  timestamp: '2026-08-12T07:25:18Z'
+  trust_id: trust-001
+  visit_id: vst-a2401eb3
+  waiting_time_minutes: 137
+- admission_flag: 1
+  department: Orthopedics
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-946254210
+  region: Birmingham
+  timestamp: '2026-08-12T18:25:18Z'
+  trust_id: trust-003
+  visit_id: vst-1eba7c26
+  waiting_time_minutes: 286
+- admission_flag: 0
+  department: Cardiology
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-804482728
+  region: Birmingham
+  timestamp: '2026-08-12T01:19:18Z'
+  trust_id: trust-003
+  visit_id: vst-b3d627d3
+  waiting_time_minutes: 111
+- admission_flag: 0
+  department: Oncology
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-321634071
+  region: Birmingham
+  timestamp: '2026-08-12T13:19:18Z'
+  trust_id: trust-003
+  visit_id: vst-ac8f9e9e
+  waiting_time_minutes: 335
+- admission_flag: 1
+  department: Pediatrics
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-288281536
+  region: Bristol
+  timestamp: '2026-08-12T05:50:18Z'
+  trust_id: trust-006
+  visit_id: vst-222cb1fd
+  waiting_time_minutes: 266
+- admission_flag: 0
+  department: General_Surgery
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-885755387
+  region: Birmingham
+  timestamp: '2026-08-12T19:15:18Z'
+  trust_id: trust-003
+  visit_id: vst-0c66f3de
+  waiting_time_minutes: 123
+- admission_flag: 0
+  department: Cardiology
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-316014416
+  region: Birmingham
+  timestamp: '2026-08-11T23:44:18Z'
+  trust_id: trust-003
+  visit_id: vst-b11aaa38
+  waiting_time_minutes: 359
+- admission_flag: 0
+  department: Pediatrics
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-215143468
+  region: Birmingham
+  timestamp: '2026-08-12T11:06:18Z'
+  trust_id: trust-003
+  visit_id: vst-9ec2f452
+  waiting_time_minutes: 233
+- admission_flag: 0
+  department: Cardiology
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-243248917
+  region: Manchester
+  timestamp: '2026-08-11T23:51:18Z'
+  trust_id: trust-002
+  visit_id: vst-29454640
+  waiting_time_minutes: 312
+- admission_flag: 1
+  department: Oncology
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-139975756
+  region: Manchester
+  timestamp: '2026-08-12T17:04:18Z'
+  trust_id: trust-002
+  visit_id: vst-b478e350
+  waiting_time_minutes: 21
+- admission_flag: 1
+  department: A&E
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-417429141
+  region: Glasgow
+  timestamp: '2026-08-12T12:58:18Z'
+  trust_id: trust-004
+  visit_id: vst-24c0b40b
+  waiting_time_minutes: 74
+- admission_flag: 0
+  department: Pediatrics
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-348996395
+  region: Birmingham
+  timestamp: '2026-08-11T23:49:18Z'
+  trust_id: trust-003
+  visit_id: vst-0d0d128a
+  waiting_time_minutes: 195
+- admission_flag: 0
+  department: Cardiology
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-996606933
+  region: Bristol
+  timestamp: '2026-08-12T02:45:18Z'
+  trust_id: trust-006
+  visit_id: vst-dc9ae259
+  waiting_time_minutes: 35
+- admission_flag: 1
+  department: A&E
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-921285297
+  region: London
+  timestamp: '2026-08-12T00:45:18Z'
+  trust_id: trust-001
+  visit_id: vst-588c191c
+  waiting_time_minutes: 14
+- admission_flag: 1
+  department: Oncology
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-792240927
+  region: Birmingham
+  timestamp: '2026-08-12T13:49:18Z'
+  trust_id: trust-003
+  visit_id: vst-453a1001
+  waiting_time_minutes: 200
+- admission_flag: 1
+  department: A&E
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-992654252
+  region: Manchester
+  timestamp: '2026-08-12T04:03:18Z'
+  trust_id: trust-002
+  visit_id: vst-5c66b1d6
+  waiting_time_minutes: 191
+- admission_flag: 0
+  department: Oncology
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-671339110
+  region: London
+  timestamp: '2026-08-12T00:06:18Z'
+  trust_id: trust-001
+  visit_id: vst-3a320d1e
+  waiting_time_minutes: 120
+- admission_flag: 0
+  department: A&E
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-581293852
+  region: London
+  timestamp: '2026-08-12T18:00:18Z'
+  trust_id: trust-001
+  visit_id: vst-f184c4c8
+  waiting_time_minutes: 226
+- admission_flag: 1
+  department: Orthopedics
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-923671194
+  region: Leeds
+  timestamp: '2026-08-12T12:36:18Z'
+  trust_id: trust-005
+  visit_id: vst-9a5f8834
+  waiting_time_minutes: 119
+- admission_flag: 0
+  department: A&E
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-471066478
+  region: Glasgow
+  timestamp: '2026-08-12T03:16:18Z'
+  trust_id: trust-004
+  visit_id: vst-45d3c0bf
+  waiting_time_minutes: 235
+- admission_flag: 0
+  department: Oncology
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-867094254
+  region: Glasgow
+  timestamp: '2026-08-12T19:55:18Z'
+  trust_id: trust-004
+  visit_id: vst-b982a47f
+  waiting_time_minutes: 229
+- admission_flag: 1
+  department: General_Surgery
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-387205749
+  region: London
+  timestamp: '2026-08-12T20:55:18Z'
+  trust_id: trust-001
+  visit_id: vst-c3054f20
+  waiting_time_minutes: 258
+- admission_flag: 1
+  department: Oncology
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-463256141
+  region: Manchester
+  timestamp: '2026-08-11T23:29:18Z'
+  trust_id: trust-002
+  visit_id: vst-6e322275
+  waiting_time_minutes: 161
+- admission_flag: 0
+  department: Orthopedics
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-407429133
+  region: Manchester
+  timestamp: '2026-08-12T11:34:18Z'
+  trust_id: trust-002
+  visit_id: vst-7a985b1c
+  waiting_time_minutes: 96
+- admission_flag: 1
+  department: A&E
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-955017356
+  region: Leeds
+  timestamp: '2026-08-12T09:21:18Z'
+  trust_id: trust-005
+  visit_id: vst-d42cb837
+  waiting_time_minutes: 150
+- admission_flag: 0
+  department: A&E
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-705571738
+  region: Leeds
+  timestamp: '2026-08-12T19:22:18Z'
+  trust_id: trust-005
+  visit_id: vst-e1d72bf5
+  waiting_time_minutes: 318
+- admission_flag: 1
+  department: Pediatrics
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-993089775
+  region: Bristol
+  timestamp: '2026-08-12T22:28:18Z'
+  trust_id: trust-006
+  visit_id: vst-ef7976ff
+  waiting_time_minutes: 272
+- admission_flag: 1
+  department: General_Surgery
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-861997877
+  region: London
+  timestamp: '2026-08-11T23:26:18Z'
+  trust_id: trust-001
+  visit_id: vst-fc72b771
+  waiting_time_minutes: 70
+- admission_flag: 1
+  department: General_Surgery
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-557624430
+  region: Manchester
+  timestamp: '2026-08-12T21:42:18Z'
+  trust_id: trust-002
+  visit_id: vst-6104a27a
+  waiting_time_minutes: 57
+- admission_flag: 0
+  department: A&E
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-127167661
+  region: Manchester
+  timestamp: '2026-08-12T06:11:18Z'
+  trust_id: trust-002
+  visit_id: vst-37a31653
+  waiting_time_minutes: 166
+- admission_flag: 0
+  department: General_Surgery
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-278717026
+  region: Birmingham
+  timestamp: '2026-08-12T14:33:18Z'
+  trust_id: trust-003
+  visit_id: vst-26917573
+  waiting_time_minutes: 348
+- admission_flag: 0
+  department: A&E
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-564759721
+  region: London
+  timestamp: '2026-08-12T10:10:18Z'
+  trust_id: trust-001
+  visit_id: vst-b0f21868
+  waiting_time_minutes: 80
+- admission_flag: 1
+  department: Pediatrics
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-450234884
+  region: Glasgow
+  timestamp: '2026-08-12T16:23:18Z'
+  trust_id: trust-004
+  visit_id: vst-827f0b47
+  waiting_time_minutes: 123
+- admission_flag: 0
+  department: A&E
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-431099788
+  region: Leeds
+  timestamp: '2026-08-12T05:47:18Z'
+  trust_id: trust-005
+  visit_id: vst-c03d38a4
+  waiting_time_minutes: 135
+- admission_flag: 1
+  department: General_Surgery
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-869321147
+  region: Manchester
+  timestamp: '2026-08-12T05:19:18Z'
+  trust_id: trust-002
+  visit_id: vst-ed9e9b72
+  waiting_time_minutes: 175
+- admission_flag: 0
+  department: Cardiology
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-236181420
+  region: London
+  timestamp: '2026-08-12T02:03:18Z'
+  trust_id: trust-001
+  visit_id: vst-b692539e
+  waiting_time_minutes: 314
+- admission_flag: 0
+  department: A&E
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-499092217
+  region: Leeds
+  timestamp: '2026-08-12T21:33:18Z'
+  trust_id: trust-005
+  visit_id: vst-23082ab7
+  waiting_time_minutes: 222
+- admission_flag: 1
+  department: General_Surgery
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-742054155
+  region: Leeds
+  timestamp: '2026-08-12T16:27:18Z'
+  trust_id: trust-005
+  visit_id: vst-a121c067
+  waiting_time_minutes: 43
+- admission_flag: 0
+  department: Orthopedics
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-753141796
+  region: London
+  timestamp: '2026-08-12T15:30:18Z'
+  trust_id: trust-001
+  visit_id: vst-be65bc65
+  waiting_time_minutes: 192
+- admission_flag: 1
+  department: Orthopedics
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-101002859
+  region: Leeds
+  timestamp: '2026-08-12T09:36:18Z'
+  trust_id: trust-005
+  visit_id: vst-082b9ec0
+  waiting_time_minutes: 277
+- admission_flag: 0
+  department: Orthopedics
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-637674876
+  region: Manchester
+  timestamp: '2026-08-12T02:02:18Z'
+  trust_id: trust-002
+  visit_id: vst-0a5da01c
+  waiting_time_minutes: 22
+- admission_flag: 1
+  department: Pediatrics
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-549852697
+  region: Leeds
+  timestamp: '2026-08-12T07:48:18Z'
+  trust_id: trust-005
+  visit_id: vst-99d9b7cd
+  waiting_time_minutes: 253
+- admission_flag: 1
+  department: A&E
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-553849780
+  region: London
+  timestamp: '2026-08-12T06:58:18Z'
+  trust_id: trust-001
+  visit_id: vst-df2e5534
+  waiting_time_minutes: 259
+- admission_flag: 1
+  department: General_Surgery
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-383102875
+  region: Glasgow
+  timestamp: '2026-08-12T21:08:18Z'
+  trust_id: trust-004
+  visit_id: vst-06672f47
+  waiting_time_minutes: 286
+- admission_flag: 0
+  department: Cardiology
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-233083475
+  region: Glasgow
+  timestamp: '2026-08-12T12:54:18Z'
+  trust_id: trust-004
+  visit_id: vst-a8735c8b
+  waiting_time_minutes: 332
+- admission_flag: 1
+  department: General_Surgery
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-993333991
+  region: Birmingham
+  timestamp: '2026-08-12T04:13:18Z'
+  trust_id: trust-003
+  visit_id: vst-5025e511
+  waiting_time_minutes: 90
+- admission_flag: 1
+  department: Cardiology
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-658529791
+  region: Birmingham
+  timestamp: '2026-08-12T03:27:18Z'
+  trust_id: trust-003
+  visit_id: vst-9f86db94
+  waiting_time_minutes: 141
+- admission_flag: 1
+  department: Cardiology
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-180734506
+  region: London
+  timestamp: '2026-08-12T12:36:18Z'
+  trust_id: trust-001
+  visit_id: vst-19d945ba
+  waiting_time_minutes: 181
+- admission_flag: 1
+  department: Oncology
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-463258301
+  region: Leeds
+  timestamp: '2026-08-12T16:31:18Z'
+  trust_id: trust-005
+  visit_id: vst-53a361a3
+  waiting_time_minutes: 111
+- admission_flag: 0
+  department: Orthopedics
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-249015426
+  region: Birmingham
+  timestamp: '2026-08-12T17:15:18Z'
+  trust_id: trust-003
+  visit_id: vst-98f6ea25
+  waiting_time_minutes: 130
+- admission_flag: 1
+  department: Pediatrics
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-954311355
+  region: Manchester
+  timestamp: '2026-08-12T10:02:18Z'
+  trust_id: trust-002
+  visit_id: vst-1894bb7b
+  waiting_time_minutes: 50
+- admission_flag: 1
+  department: Orthopedics
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-944628628
+  region: Manchester
+  timestamp: '2026-08-12T17:41:18Z'
+  trust_id: trust-002
+  visit_id: vst-95b9ed91
+  waiting_time_minutes: 142
+- admission_flag: 0
+  department: Pediatrics
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-788710753
+  region: Leeds
+  timestamp: '2026-08-12T03:04:18Z'
+  trust_id: trust-005
+  visit_id: vst-856b37e7
+  waiting_time_minutes: 202
+- admission_flag: 0
+  department: Oncology
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-957233556
+  region: Bristol
+  timestamp: '2026-08-12T08:52:18Z'
+  trust_id: trust-006
+  visit_id: vst-35b9399b
+  waiting_time_minutes: 124
+- admission_flag: 1
+  department: Pediatrics
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-905805717
+  region: London
+  timestamp: '2026-08-12T17:38:18Z'
+  trust_id: trust-001
+  visit_id: vst-f354fb13
+  waiting_time_minutes: 324
+- admission_flag: 1
+  department: Pediatrics
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-886540032
+  region: Glasgow
+  timestamp: '2026-08-12T05:13:18Z'
+  trust_id: trust-004
+  visit_id: vst-46b7be37
+  waiting_time_minutes: 246
+- admission_flag: 1
+  department: Orthopedics
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-540762736
+  region: Bristol
+  timestamp: '2026-08-12T02:09:18Z'
+  trust_id: trust-006
+  visit_id: vst-ac908d82
+  waiting_time_minutes: 260
+- admission_flag: 0
+  department: Orthopedics
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-597497292
+  region: Birmingham
+  timestamp: '2026-08-11T23:57:18Z'
+  trust_id: trust-003
+  visit_id: vst-157032e5
+  waiting_time_minutes: 241
+- admission_flag: 0
+  department: Pediatrics
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-548613139
+  region: London
+  timestamp: '2026-08-12T10:00:18Z'
+  trust_id: trust-001
+  visit_id: vst-8ec7a571
+  waiting_time_minutes: 164
+- admission_flag: 1
+  department: Pediatrics
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-387120690
+  region: Manchester
+  timestamp: '2026-08-12T00:33:18Z'
+  trust_id: trust-002
+  visit_id: vst-1cf21fd1
+  waiting_time_minutes: 359
+- admission_flag: 1
+  department: General_Surgery
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-184044711
+  region: Bristol
+  timestamp: '2026-08-11T23:49:18Z'
+  trust_id: trust-006
+  visit_id: vst-29088c50
+  waiting_time_minutes: 281
+- admission_flag: 0
+  department: General_Surgery
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-344513250
+  region: Bristol
+  timestamp: '2026-08-12T04:22:18Z'
+  trust_id: trust-006
+  visit_id: vst-5b50c98c
+  waiting_time_minutes: 22
+- admission_flag: 0
+  department: A&E
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-500626245
+  region: Glasgow
+  timestamp: '2026-08-12T17:42:18Z'
+  trust_id: trust-004
+  visit_id: vst-c406fd34
+  waiting_time_minutes: 330
+- admission_flag: 1
+  department: Oncology
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-714374236
+  region: Manchester
+  timestamp: '2026-08-12T04:09:18Z'
+  trust_id: trust-002
+  visit_id: vst-79d43caf
+  waiting_time_minutes: 174
+- admission_flag: 0
+  department: Orthopedics
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-907272675
+  region: Birmingham
+  timestamp: '2026-08-12T15:21:18Z'
+  trust_id: trust-003
+  visit_id: vst-239d1018
+  waiting_time_minutes: 49
+- admission_flag: 1
+  department: General_Surgery
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-462514293
+  region: Glasgow
+  timestamp: '2026-08-12T12:20:18Z'
+  trust_id: trust-004
+  visit_id: vst-0b382ce2
+  waiting_time_minutes: 209
+- admission_flag: 1
+  department: Orthopedics
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-932956706
+  region: Bristol
+  timestamp: '2026-08-12T11:17:18Z'
+  trust_id: trust-006
+  visit_id: vst-052ccde5
+  waiting_time_minutes: 32
+- admission_flag: 0
+  department: Pediatrics
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-268260006
+  region: Birmingham
+  timestamp: '2026-08-12T17:06:18Z'
+  trust_id: trust-003
+  visit_id: vst-11b326ab
+  waiting_time_minutes: 346
+- admission_flag: 1
+  department: A&E
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-767307407
+  region: London
+  timestamp: '2026-08-12T08:55:18Z'
+  trust_id: trust-001
+  visit_id: vst-f04f5d3b
+  waiting_time_minutes: 176
+- admission_flag: 1
+  department: A&E
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-671795352
+  region: Bristol
+  timestamp: '2026-08-12T04:22:18Z'
+  trust_id: trust-006
+  visit_id: vst-adc7e372
+  waiting_time_minutes: 262
+- admission_flag: 1
+  department: Oncology
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-678891748
+  region: Birmingham
+  timestamp: '2026-08-11T23:19:18Z'
+  trust_id: trust-003
+  visit_id: vst-f2a91368
+  waiting_time_minutes: 285
+- admission_flag: 1
+  department: Orthopedics
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-530781416
+  region: Leeds
+  timestamp: '2026-08-12T15:37:18Z'
+  trust_id: trust-005
+  visit_id: vst-429ca1a0
+  waiting_time_minutes: 315
+- admission_flag: 0
+  department: A&E
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-920312783
+  region: Glasgow
+  timestamp: '2026-08-11T23:39:18Z'
+  trust_id: trust-004
+  visit_id: vst-1dcb8e14
+  waiting_time_minutes: 307
+- admission_flag: 0
+  department: Cardiology
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-414132367
+  region: Leeds
+  timestamp: '2026-08-12T00:00:18Z'
+  trust_id: trust-005
+  visit_id: vst-febff91f
+  waiting_time_minutes: 35
+- admission_flag: 1
+  department: A&E
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-544515875
+  region: Manchester
+  timestamp: '2026-08-12T12:44:18Z'
+  trust_id: trust-002
+  visit_id: vst-71186e39
+  waiting_time_minutes: 315
+- admission_flag: 1
+  department: Orthopedics
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-506288109
+  region: Leeds
+  timestamp: '2026-08-12T10:02:18Z'
+  trust_id: trust-005
+  visit_id: vst-d58d9849
+  waiting_time_minutes: 29
+- admission_flag: 1
+  department: Oncology
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-502767435
+  region: Leeds
+  timestamp: '2026-08-12T03:39:18Z'
+  trust_id: trust-005
+  visit_id: vst-afffffcc
+  waiting_time_minutes: 45
+- admission_flag: 0
+  department: General_Surgery
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-771858057
+  region: Birmingham
+  timestamp: '2026-08-12T15:47:18Z'
+  trust_id: trust-003
+  visit_id: vst-1d46bcdd
+  waiting_time_minutes: 289
+- admission_flag: 1
+  department: Cardiology
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-197241246
+  region: Leeds
+  timestamp: '2026-08-12T00:20:18Z'
+  trust_id: trust-005
+  visit_id: vst-ed4eb62c
+  waiting_time_minutes: 73
+- admission_flag: 0
+  department: Cardiology
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-651772423
+  region: Leeds
+  timestamp: '2026-08-12T04:33:18Z'
+  trust_id: trust-005
+  visit_id: vst-f408ad7b
+  waiting_time_minutes: 237
+- admission_flag: 1
+  department: Pediatrics
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-293814468
+  region: London
+  timestamp: '2026-08-12T21:33:18Z'
+  trust_id: trust-001
+  visit_id: vst-83d94d81
+  waiting_time_minutes: 261
+- admission_flag: 0
+  department: General_Surgery
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-661106738
+  region: Leeds
+  timestamp: '2026-08-12T02:04:18Z'
+  trust_id: trust-005
+  visit_id: vst-e5e4740a
+  waiting_time_minutes: 73
+- admission_flag: 0
+  department: Pediatrics
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-838740390
+  region: Birmingham
+  timestamp: '2026-08-11T23:48:18Z'
+  trust_id: trust-003
+  visit_id: vst-a8d90a98
+  waiting_time_minutes: 227
+- admission_flag: 1
+  department: General_Surgery
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-706447421
+  region: Glasgow
+  timestamp: '2026-08-12T19:46:18Z'
+  trust_id: trust-004
+  visit_id: vst-cafb0c59
+  waiting_time_minutes: 332
+- admission_flag: 1
+  department: Cardiology
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-286228084
+  region: Glasgow
+  timestamp: '2026-08-11T23:57:18Z'
+  trust_id: trust-004
+  visit_id: vst-9b50fc00
+  waiting_time_minutes: 164
+- admission_flag: 1
+  department: Orthopedics
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-998622641
+  region: Manchester
+  timestamp: '2026-08-12T14:44:18Z'
+  trust_id: trust-002
+  visit_id: vst-4d7f97a4
+  waiting_time_minutes: 163
+- admission_flag: 0
+  department: Oncology
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-782612116
+  region: Birmingham
+  timestamp: '2026-08-12T07:12:18Z'
+  trust_id: trust-003
+  visit_id: vst-58c6d9ab
+  waiting_time_minutes: 295
+- admission_flag: 0
+  department: Orthopedics
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-737142623
+  region: Leeds
+  timestamp: '2026-08-12T03:30:18Z'
+  trust_id: trust-005
+  visit_id: vst-1a2c0d87
+  waiting_time_minutes: 76
+- admission_flag: 0
+  department: Orthopedics
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-600731979
+  region: Glasgow
+  timestamp: '2026-08-12T14:47:18Z'
+  trust_id: trust-004
+  visit_id: vst-142cafbc
+  waiting_time_minutes: 221
+- admission_flag: 1
+  department: Oncology
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-487000941
+  region: Glasgow
+  timestamp: '2026-08-12T14:30:18Z'
+  trust_id: trust-004
+  visit_id: vst-5b6b6f72
+  waiting_time_minutes: 138
+- admission_flag: 1
+  department: Oncology
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-695261869
+  region: Manchester
+  timestamp: '2026-08-12T20:50:18Z'
+  trust_id: trust-002
+  visit_id: vst-9eca14f5
+  waiting_time_minutes: 309
+- admission_flag: 1
+  department: Orthopedics
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-930693803
+  region: London
+  timestamp: '2026-08-12T14:29:18Z'
+  trust_id: trust-001
+  visit_id: vst-c233c5af
+  waiting_time_minutes: 235
+- admission_flag: 1
+  department: Cardiology
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-234467574
+  region: Birmingham
+  timestamp: '2026-08-12T18:46:18Z'
+  trust_id: trust-003
+  visit_id: vst-8c269dc2
+  waiting_time_minutes: 66
+- admission_flag: 1
+  department: General_Surgery
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-910219141
+  region: Birmingham
+  timestamp: '2026-08-12T12:56:18Z'
+  trust_id: trust-003
+  visit_id: vst-ad0c6cb1
+  waiting_time_minutes: 58
+- admission_flag: 0
+  department: Cardiology
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-351043488
+  region: Manchester
+  timestamp: '2026-08-12T09:48:18Z'
+  trust_id: trust-002
+  visit_id: vst-746aaf16
+  waiting_time_minutes: 263
+- admission_flag: 1
+  department: A&E
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-163314104
+  region: Birmingham
+  timestamp: '2026-08-12T08:05:18Z'
+  trust_id: trust-003
+  visit_id: vst-0adbd7b9
+  waiting_time_minutes: 159
+- admission_flag: 1
+  department: Orthopedics
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-402519198
+  region: Bristol
+  timestamp: '2026-08-12T05:48:18Z'
+  trust_id: trust-006
+  visit_id: vst-08aa0d1d
+  waiting_time_minutes: 81
+- admission_flag: 0
+  department: Cardiology
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-732766233
+  region: London
+  timestamp: '2026-08-11T23:29:18Z'
+  trust_id: trust-001
+  visit_id: vst-f859487b
+  waiting_time_minutes: 213
+- admission_flag: 0
+  department: A&E
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-121975491
+  region: Manchester
+  timestamp: '2026-08-12T14:52:18Z'
+  trust_id: trust-002
+  visit_id: vst-4b6caef1
+  waiting_time_minutes: 46
+- admission_flag: 1
+  department: Oncology
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-224164931
+  region: Bristol
+  timestamp: '2026-08-12T11:03:18Z'
+  trust_id: trust-006
+  visit_id: vst-2d541461
+  waiting_time_minutes: 317
+- admission_flag: 0
+  department: Pediatrics
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-649109822
+  region: Manchester
+  timestamp: '2026-08-12T04:32:18Z'
+  trust_id: trust-002
+  visit_id: vst-d815c451
+  waiting_time_minutes: 43
+- admission_flag: 0
+  department: Pediatrics
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-132466965
+  region: Leeds
+  timestamp: '2026-08-12T20:17:18Z'
+  trust_id: trust-005
+  visit_id: vst-8cfcfe46
+  waiting_time_minutes: 18
+- admission_flag: 0
+  department: Oncology
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-288198240
+  region: Manchester
+  timestamp: '2026-08-12T14:26:18Z'
+  trust_id: trust-002
+  visit_id: vst-ad655292
+  waiting_time_minutes: 204
+- admission_flag: 1
+  department: General_Surgery
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-493597193
+  region: Manchester
+  timestamp: '2026-08-12T09:44:18Z'
+  trust_id: trust-002
+  visit_id: vst-2a74112b
+  waiting_time_minutes: 33
+- admission_flag: 1
+  department: Pediatrics
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-411316247
+  region: Birmingham
+  timestamp: '2026-08-12T21:18:18Z'
+  trust_id: trust-003
+  visit_id: vst-e7e292a1
+  waiting_time_minutes: 317
+- admission_flag: 0
+  department: Orthopedics
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-932463240
+  region: Leeds
+  timestamp: '2026-08-12T07:49:18Z'
+  trust_id: trust-005
+  visit_id: vst-55af1ba4
+  waiting_time_minutes: 107
+- admission_flag: 1
+  department: Pediatrics
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-274285328
+  region: Glasgow
+  timestamp: '2026-08-12T00:22:18Z'
+  trust_id: trust-004
+  visit_id: vst-83d56c76
+  waiting_time_minutes: 109
+- admission_flag: 1
+  department: Pediatrics
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-179060994
+  region: London
+  timestamp: '2026-08-12T19:55:18Z'
+  trust_id: trust-001
+  visit_id: vst-614dbf07
+  waiting_time_minutes: 171
+- admission_flag: 0
+  department: Pediatrics
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-319534489
+  region: Leeds
+  timestamp: '2026-08-12T05:45:18Z'
+  trust_id: trust-005
+  visit_id: vst-cd834041
+  waiting_time_minutes: 113
+- admission_flag: 1
+  department: Pediatrics
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-460035226
+  region: Birmingham
+  timestamp: '2026-08-12T06:08:18Z'
+  trust_id: trust-003
+  visit_id: vst-83cae743
+  waiting_time_minutes: 357
+- admission_flag: 1
+  department: Pediatrics
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-349705450
+  region: London
+  timestamp: '2026-08-12T20:24:18Z'
+  trust_id: trust-001
+  visit_id: vst-4f71bd4a
+  waiting_time_minutes: 151
+- admission_flag: 1
+  department: Orthopedics
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-296044739
+  region: Glasgow
+  timestamp: '2026-08-12T00:14:18Z'
+  trust_id: trust-004
+  visit_id: vst-89e75665
+  waiting_time_minutes: 308
+- admission_flag: 0
+  department: Pediatrics
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-912321887
+  region: Manchester
+  timestamp: '2026-08-12T12:52:18Z'
+  trust_id: trust-002
+  visit_id: vst-8496d2cc
+  waiting_time_minutes: 160
+- admission_flag: 0
+  department: Cardiology
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-949601143
+  region: London
+  timestamp: '2026-08-12T12:59:18Z'
+  trust_id: trust-001
+  visit_id: vst-373ffa0a
+  waiting_time_minutes: 243
+- admission_flag: 0
+  department: Pediatrics
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-325288036
+  region: Manchester
+  timestamp: '2026-08-12T04:26:18Z'
+  trust_id: trust-002
+  visit_id: vst-3ad9fe4f
+  waiting_time_minutes: 252
+- admission_flag: 0
+  department: Orthopedics
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-951185997
+  region: Birmingham
+  timestamp: '2026-08-11T23:23:18Z'
+  trust_id: trust-003
+  visit_id: vst-abf95913
+  waiting_time_minutes: 86
+- admission_flag: 0
+  department: A&E
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-652858433
+  region: Birmingham
+  timestamp: '2026-08-12T11:27:18Z'
+  trust_id: trust-003
+  visit_id: vst-9329fd59
+  waiting_time_minutes: 223
+- admission_flag: 1
+  department: Cardiology
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-865266895
+  region: London
+  timestamp: '2026-08-12T07:19:18Z'
+  trust_id: trust-001
+  visit_id: vst-ad40785a
+  waiting_time_minutes: 102
+- admission_flag: 0
+  department: A&E
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-393630646
+  region: Glasgow
+  timestamp: '2026-08-12T21:15:18Z'
+  trust_id: trust-004
+  visit_id: vst-fb801989
+  waiting_time_minutes: 266
+- admission_flag: 1
+  department: General_Surgery
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-804044438
+  region: Manchester
+  timestamp: '2026-08-12T14:48:18Z'
+  trust_id: trust-002
+  visit_id: vst-0588fc4c
+  waiting_time_minutes: 112
+- admission_flag: 1
+  department: A&E
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-832395179
+  region: Manchester
+  timestamp: '2026-08-12T05:59:18Z'
+  trust_id: trust-002
+  visit_id: vst-34cd294d
+  waiting_time_minutes: 162
+- admission_flag: 1
+  department: A&E
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-458081494
+  region: Manchester
+  timestamp: '2026-08-12T04:44:18Z'
+  trust_id: trust-002
+  visit_id: vst-024d3b68
+  waiting_time_minutes: 168
+- admission_flag: 0
+  department: Oncology
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-300122025
+  region: Manchester
+  timestamp: '2026-08-12T07:38:18Z'
+  trust_id: trust-002
+  visit_id: vst-b8d03e05
+  waiting_time_minutes: 204
+- admission_flag: 1
+  department: Cardiology
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-312409066
+  region: Leeds
+  timestamp: '2026-08-11T23:54:18Z'
+  trust_id: trust-005
+  visit_id: vst-6a44aa5c
+  waiting_time_minutes: 263
+- admission_flag: 1
+  department: Pediatrics
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-515277271
+  region: Glasgow
+  timestamp: '2026-08-12T05:48:18Z'
+  trust_id: trust-004
+  visit_id: vst-e799848f
+  waiting_time_minutes: 173
+- admission_flag: 1
+  department: Pediatrics
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-786263416
+  region: Leeds
+  timestamp: '2026-08-12T20:51:18Z'
+  trust_id: trust-005
+  visit_id: vst-6783fb56
+  waiting_time_minutes: 159
+- admission_flag: 1
+  department: A&E
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-610636247
+  region: Bristol
+  timestamp: '2026-08-11T23:40:18Z'
+  trust_id: trust-006
+  visit_id: vst-5f27f1e9
+  waiting_time_minutes: 98
+- admission_flag: 1
+  department: Orthopedics
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-268681568
+  region: London
+  timestamp: '2026-08-12T06:58:18Z'
+  trust_id: trust-001
+  visit_id: vst-85b08a11
+  waiting_time_minutes: 78
+- admission_flag: 0
+  department: Oncology
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-196275965
+  region: Manchester
+  timestamp: '2026-08-12T19:20:18Z'
+  trust_id: trust-002
+  visit_id: vst-cbe9afe2
+  waiting_time_minutes: 91
+- admission_flag: 0
+  department: Orthopedics
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-448966664
+  region: Bristol
+  timestamp: '2026-08-12T04:30:18Z'
+  trust_id: trust-006
+  visit_id: vst-13fe26be
+  waiting_time_minutes: 87
+- admission_flag: 1
+  department: Oncology
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-968817854
+  region: Manchester
+  timestamp: '2026-08-12T03:35:18Z'
+  trust_id: trust-002
+  visit_id: vst-0f9eff2a
+  waiting_time_minutes: 183
+- admission_flag: 0
+  department: A&E
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-210604245
+  region: Glasgow
+  timestamp: '2026-08-12T17:12:18Z'
+  trust_id: trust-004
+  visit_id: vst-48c3f6e0
+  waiting_time_minutes: 77
+- admission_flag: 0
+  department: Orthopedics
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-448028107
+  region: Bristol
+  timestamp: '2026-08-12T20:15:18Z'
+  trust_id: trust-006
+  visit_id: vst-aebaba5f
+  waiting_time_minutes: 148
+- admission_flag: 1
+  department: Cardiology
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-123536318
+  region: London
+  timestamp: '2026-08-12T02:15:18Z'
+  trust_id: trust-001
+  visit_id: vst-0600b9fd
+  waiting_time_minutes: 239
+- admission_flag: 1
+  department: Oncology
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-891035915
+  region: Birmingham
+  timestamp: '2026-08-12T16:22:18Z'
+  trust_id: trust-003
+  visit_id: vst-e62ee1ce
+  waiting_time_minutes: 99
+- admission_flag: 0
+  department: Cardiology
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-102555537
+  region: Manchester
+  timestamp: '2026-08-12T07:46:18Z'
+  trust_id: trust-002
+  visit_id: vst-916f1feb
+  waiting_time_minutes: 275
+- admission_flag: 0
+  department: Pediatrics
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-723822532
+  region: Bristol
+  timestamp: '2026-08-12T17:28:18Z'
+  trust_id: trust-006
+  visit_id: vst-a2193de0
+  waiting_time_minutes: 123
+- admission_flag: 1
+  department: Pediatrics
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-711572897
+  region: Manchester
+  timestamp: '2026-08-12T02:17:18Z'
+  trust_id: trust-002
+  visit_id: vst-9f43566a
+  waiting_time_minutes: 239
+- admission_flag: 0
+  department: General_Surgery
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-563843480
+  region: Manchester
+  timestamp: '2026-08-12T06:11:18Z'
+  trust_id: trust-002
+  visit_id: vst-36c430ef
+  waiting_time_minutes: 297
+- admission_flag: 0
+  department: Cardiology
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-153336735
+  region: Birmingham
+  timestamp: '2026-08-12T08:54:18Z'
+  trust_id: trust-003
+  visit_id: vst-9d3bcfdd
+  waiting_time_minutes: 340
+- admission_flag: 1
+  department: Cardiology
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-906540447
+  region: Leeds
+  timestamp: '2026-08-12T03:37:18Z'
+  trust_id: trust-005
+  visit_id: vst-c19042ba
+  waiting_time_minutes: 288
+- admission_flag: 0
+  department: A&E
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-918786403
+  region: Birmingham
+  timestamp: '2026-08-12T03:31:18Z'
+  trust_id: trust-003
+  visit_id: vst-a29399ed
+  waiting_time_minutes: 216
+- admission_flag: 0
+  department: Oncology
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-522432020
+  region: Bristol
+  timestamp: '2026-08-12T16:28:18Z'
+  trust_id: trust-006
+  visit_id: vst-fd29859e
+  waiting_time_minutes: 233
+- admission_flag: 0
+  department: General_Surgery
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-869095100
+  region: Birmingham
+  timestamp: '2026-08-12T00:40:18Z'
+  trust_id: trust-003
+  visit_id: vst-3c8015b1
+  waiting_time_minutes: 153
+- admission_flag: 1
+  department: Oncology
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-467733396
+  region: Manchester
+  timestamp: '2026-08-12T14:11:18Z'
+  trust_id: trust-002
+  visit_id: vst-92a5928a
+  waiting_time_minutes: 115
+- admission_flag: 0
+  department: Oncology
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-736427748
+  region: Birmingham
+  timestamp: '2026-08-11T22:42:18Z'
+  trust_id: trust-003
+  visit_id: vst-568c0f96
+  waiting_time_minutes: 322
+- admission_flag: 0
+  department: Pediatrics
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-154304238
+  region: Leeds
+  timestamp: '2026-08-12T02:37:18Z'
+  trust_id: trust-005
+  visit_id: vst-953cfb5a
+  waiting_time_minutes: 189
+- admission_flag: 0
+  department: Orthopedics
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-309200560
+  region: Bristol
+  timestamp: '2026-08-12T20:34:18Z'
+  trust_id: trust-006
+  visit_id: vst-5fae8fd8
+  waiting_time_minutes: 36
+- admission_flag: 0
+  department: Orthopedics
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-567042375
+  region: Manchester
+  timestamp: '2026-08-12T05:37:18Z'
+  trust_id: trust-002
+  visit_id: vst-99362dbe
+  waiting_time_minutes: 276
+- admission_flag: 0
+  department: Orthopedics
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-502007932
+  region: Birmingham
+  timestamp: '2026-08-12T18:31:18Z'
+  trust_id: trust-003
+  visit_id: vst-ae60b591
+  waiting_time_minutes: 150
+- admission_flag: 1
+  department: A&E
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-998680936
+  region: Bristol
+  timestamp: '2026-08-12T08:47:18Z'
+  trust_id: trust-006
+  visit_id: vst-109e37cb
+  waiting_time_minutes: 110
+- admission_flag: 1
+  department: Pediatrics
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-807920613
+  region: Glasgow
+  timestamp: '2026-08-12T18:30:18Z'
+  trust_id: trust-004
+  visit_id: vst-d025a2b4
+  waiting_time_minutes: 318
+- admission_flag: 0
+  department: General_Surgery
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-711136697
+  region: Bristol
+  timestamp: '2026-08-12T14:12:18Z'
+  trust_id: trust-006
+  visit_id: vst-4ecf0643
+  waiting_time_minutes: 21
+- admission_flag: 0
+  department: Oncology
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-324148621
+  region: Bristol
+  timestamp: '2026-08-12T18:07:18Z'
+  trust_id: trust-006
+  visit_id: vst-d36da13c
+  waiting_time_minutes: 76
+- admission_flag: 1
+  department: Pediatrics
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-103681923
+  region: London
+  timestamp: '2026-08-12T00:30:18Z'
+  trust_id: trust-001
+  visit_id: vst-0a3c16ee
+  waiting_time_minutes: 70
+- admission_flag: 0
+  department: A&E
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-385963504
+  region: Manchester
+  timestamp: '2026-08-12T18:02:18Z'
+  trust_id: trust-002
+  visit_id: vst-4f82901d
+  waiting_time_minutes: 99
+- admission_flag: 1
+  department: Pediatrics
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-772343523
+  region: Bristol
+  timestamp: '2026-08-12T08:57:18Z'
+  trust_id: trust-006
+  visit_id: vst-8ba2ea5b
+  waiting_time_minutes: 42
+- admission_flag: 0
+  department: Orthopedics
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-884802796
+  region: London
+  timestamp: '2026-08-12T09:10:18Z'
+  trust_id: trust-001
+  visit_id: vst-98eefa31
+  waiting_time_minutes: 234
+- admission_flag: 1
+  department: A&E
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-483512168
+  region: Glasgow
+  timestamp: '2026-08-12T02:06:18Z'
+  trust_id: trust-004
+  visit_id: vst-2dcaf28b
+  waiting_time_minutes: 324
+- admission_flag: 1
+  department: Pediatrics
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-995798326
+  region: Glasgow
+  timestamp: '2026-08-12T09:21:18Z'
+  trust_id: trust-004
+  visit_id: vst-ca66be1c
+  waiting_time_minutes: 300
+- admission_flag: 1
+  department: Cardiology
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-159314614
+  region: London
+  timestamp: '2026-08-12T06:42:18Z'
+  trust_id: trust-001
+  visit_id: vst-7dd95492
+  waiting_time_minutes: 119
+- admission_flag: 0
+  department: Pediatrics
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-604351356
+  region: London
+  timestamp: '2026-08-11T23:55:18Z'
+  trust_id: trust-001
+  visit_id: vst-88946abd
+  waiting_time_minutes: 33
+- admission_flag: 0
+  department: Cardiology
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-284515736
+  region: Birmingham
+  timestamp: '2026-08-12T11:27:18Z'
+  trust_id: trust-003
+  visit_id: vst-c50fa6bf
+  waiting_time_minutes: 136
+- admission_flag: 1
+  department: Cardiology
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-147851126
+  region: Leeds
+  timestamp: '2026-08-12T13:10:18Z'
+  trust_id: trust-005
+  visit_id: vst-58d7c551
+  waiting_time_minutes: 355
+- admission_flag: 1
+  department: Pediatrics
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-303593615
+  region: London
+  timestamp: '2026-08-12T12:31:18Z'
+  trust_id: trust-001
+  visit_id: vst-9b74d008
+  waiting_time_minutes: 233
+- admission_flag: 0
+  department: Orthopedics
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-982836879
+  region: London
+  timestamp: '2026-08-12T20:31:18Z'
+  trust_id: trust-001
+  visit_id: vst-cd2ad116
+  waiting_time_minutes: 151
+- admission_flag: 1
+  department: Cardiology
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-298109373
+  region: London
+  timestamp: '2026-08-12T08:44:18Z'
+  trust_id: trust-001
+  visit_id: vst-29081f5c
+  waiting_time_minutes: 40
+- admission_flag: 0
+  department: Cardiology
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-780840397
+  region: London
+  timestamp: '2026-08-12T14:55:18Z'
+  trust_id: trust-001
+  visit_id: vst-37d35fe7
+  waiting_time_minutes: 206
+- admission_flag: 1
+  department: A&E
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-319628708
+  region: Bristol
+  timestamp: '2026-08-12T10:37:18Z'
+  trust_id: trust-006
+  visit_id: vst-6caeac31
+  waiting_time_minutes: 24
+- admission_flag: 1
+  department: Orthopedics
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-324810835
+  region: Manchester
+  timestamp: '2026-08-12T15:06:18Z'
+  trust_id: trust-002
+  visit_id: vst-8aee17f8
+  waiting_time_minutes: 76
+- admission_flag: 1
+  department: Oncology
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-492309464
+  region: Birmingham
+  timestamp: '2026-08-12T01:51:18Z'
+  trust_id: trust-003
+  visit_id: vst-3c145c7f
+  waiting_time_minutes: 96
+- admission_flag: 1
+  department: Pediatrics
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-976084740
+  region: London
+  timestamp: '2026-08-12T10:09:18Z'
+  trust_id: trust-001
+  visit_id: vst-c40b8666
+  waiting_time_minutes: 120
+- admission_flag: 1
+  department: Orthopedics
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-913097211
+  region: Manchester
+  timestamp: '2026-08-12T16:01:18Z'
+  trust_id: trust-002
+  visit_id: vst-0e2ed26e
+  waiting_time_minutes: 333
+- admission_flag: 0
+  department: Orthopedics
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-772473208
+  region: Bristol
+  timestamp: '2026-08-12T08:04:18Z'
+  trust_id: trust-006
+  visit_id: vst-54707730
+  waiting_time_minutes: 148
+- admission_flag: 0
+  department: General_Surgery
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-789914499
+  region: Bristol
+  timestamp: '2026-08-12T22:06:18Z'
+  trust_id: trust-006
+  visit_id: vst-dc2dbb8c
+  waiting_time_minutes: 167
+- admission_flag: 0
+  department: Oncology
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-977774146
+  region: Leeds
+  timestamp: '2026-08-12T00:45:18Z'
+  trust_id: trust-005
+  visit_id: vst-3c2c9f74
+  waiting_time_minutes: 50
+- admission_flag: 0
+  department: A&E
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-309131253
+  region: Bristol
+  timestamp: '2026-08-12T03:18:18Z'
+  trust_id: trust-006
+  visit_id: vst-4c4f5e47
+  waiting_time_minutes: 204
+- admission_flag: 1
+  department: Oncology
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-345056201
+  region: Leeds
+  timestamp: '2026-08-12T14:25:18Z'
+  trust_id: trust-005
+  visit_id: vst-428a34c2
+  waiting_time_minutes: 17
+- admission_flag: 1
+  department: Cardiology
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-736620795
+  region: Manchester
+  timestamp: '2026-08-12T07:17:18Z'
+  trust_id: trust-002
+  visit_id: vst-22f0aa04
+  waiting_time_minutes: 120
+- admission_flag: 1
+  department: Pediatrics
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-457576389
+  region: Bristol
+  timestamp: '2026-08-11T22:47:18Z'
+  trust_id: trust-006
+  visit_id: vst-10ed9e66
+  waiting_time_minutes: 333
+- admission_flag: 1
+  department: Orthopedics
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-860659256
+  region: Manchester
+  timestamp: '2026-08-12T16:53:18Z'
+  trust_id: trust-002
+  visit_id: vst-ddc96fdb
+  waiting_time_minutes: 210
+- admission_flag: 0
+  department: General_Surgery
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-263157148
+  region: Glasgow
+  timestamp: '2026-08-12T10:24:18Z'
+  trust_id: trust-004
+  visit_id: vst-820dda9c
+  waiting_time_minutes: 166
+- admission_flag: 1
+  department: A&E
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-541762429
+  region: Glasgow
+  timestamp: '2026-08-12T03:21:18Z'
+  trust_id: trust-004
+  visit_id: vst-57216607
+  waiting_time_minutes: 238
+- admission_flag: 0
+  department: Oncology
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-742519690
+  region: Bristol
+  timestamp: '2026-08-12T10:57:18Z'
+  trust_id: trust-006
+  visit_id: vst-6eecb842
+  waiting_time_minutes: 279
+- admission_flag: 0
+  department: General_Surgery
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-796891658
+  region: Leeds
+  timestamp: '2026-08-12T05:49:18Z'
+  trust_id: trust-005
+  visit_id: vst-0de4c66f
+  waiting_time_minutes: 319
+- admission_flag: 0
+  department: A&E
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-923544650
+  region: Leeds
+  timestamp: '2026-08-12T06:16:18Z'
+  trust_id: trust-005
+  visit_id: vst-d3e12a41
+  waiting_time_minutes: 93
+- admission_flag: 0
+  department: General_Surgery
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-892907259
+  region: Manchester
+  timestamp: '2026-08-12T03:46:18Z'
+  trust_id: trust-002
+  visit_id: vst-e879ad6a
+  waiting_time_minutes: 238
+- admission_flag: 0
+  department: A&E
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-414141127
+  region: Leeds
+  timestamp: '2026-08-12T21:50:18Z'
+  trust_id: trust-005
+  visit_id: vst-3c0fe2e2
+  waiting_time_minutes: 146
+- admission_flag: 1
+  department: Orthopedics
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-958867263
+  region: Manchester
+  timestamp: '2026-08-12T06:59:18Z'
+  trust_id: trust-002
+  visit_id: vst-81530785
+  waiting_time_minutes: 161
+- admission_flag: 0
+  department: A&E
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-143393425
+  region: Leeds
+  timestamp: '2026-08-12T14:58:18Z'
+  trust_id: trust-005
+  visit_id: vst-3b43073a
+  waiting_time_minutes: 70
+- admission_flag: 0
+  department: Oncology
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-751762582
+  region: Birmingham
+  timestamp: '2026-08-12T10:12:18Z'
+  trust_id: trust-003
+  visit_id: vst-17e2e2ea
+  waiting_time_minutes: 250
+- admission_flag: 1
+  department: Orthopedics
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-858934115
+  region: London
+  timestamp: '2026-08-12T05:01:18Z'
+  trust_id: trust-001
+  visit_id: vst-f05e3d9b
+  waiting_time_minutes: 302
+- admission_flag: 0
+  department: Oncology
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-746563398
+  region: Glasgow
+  timestamp: '2026-08-12T07:20:18Z'
+  trust_id: trust-004
+  visit_id: vst-aba98383
+  waiting_time_minutes: 81
+- admission_flag: 1
+  department: Orthopedics
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-429976657
+  region: London
+  timestamp: '2026-08-12T19:54:18Z'
+  trust_id: trust-001
+  visit_id: vst-0e0e3fcb
+  waiting_time_minutes: 85
+- admission_flag: 0
+  department: A&E
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-350672174
+  region: London
+  timestamp: '2026-08-12T05:12:18Z'
+  trust_id: trust-001
+  visit_id: vst-64dac2a6
+  waiting_time_minutes: 239
+- admission_flag: 0
+  department: Pediatrics
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-615607320
+  region: Manchester
+  timestamp: '2026-08-12T01:31:18Z'
+  trust_id: trust-002
+  visit_id: vst-4d27c578
+  waiting_time_minutes: 126
+- admission_flag: 1
+  department: A&E
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-289561883
+  region: Leeds
+  timestamp: '2026-08-12T15:18:18Z'
+  trust_id: trust-005
+  visit_id: vst-d6c544a9
+  waiting_time_minutes: 49
+- admission_flag: 0
+  department: Orthopedics
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-508554919
+  region: London
+  timestamp: '2026-08-12T19:54:18Z'
+  trust_id: trust-001
+  visit_id: vst-3ddcd8e4
+  waiting_time_minutes: 277
+- admission_flag: 1
+  department: Orthopedics
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-318054868
+  region: London
+  timestamp: '2026-08-12T17:56:18Z'
+  trust_id: trust-001
+  visit_id: vst-5c28ec7a
+  waiting_time_minutes: 153
+- admission_flag: 1
+  department: General_Surgery
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-530459447
+  region: Birmingham
+  timestamp: '2026-08-11T23:59:18Z'
+  trust_id: trust-003
+  visit_id: vst-67318a3e
+  waiting_time_minutes: 48
+- admission_flag: 0
+  department: Oncology
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-455017506
+  region: Manchester
+  timestamp: '2026-08-12T07:25:18Z'
+  trust_id: trust-002
+  visit_id: vst-1082bfac
+  waiting_time_minutes: 257
+- admission_flag: 0
+  department: General_Surgery
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-900167241
+  region: Glasgow
+  timestamp: '2026-08-12T21:05:18Z'
+  trust_id: trust-004
+  visit_id: vst-fbdf91ca
+  waiting_time_minutes: 275
+- admission_flag: 0
+  department: Oncology
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-774693397
+  region: Birmingham
+  timestamp: '2026-08-12T02:14:18Z'
+  trust_id: trust-003
+  visit_id: vst-48581160
+  waiting_time_minutes: 214
+- admission_flag: 1
+  department: Oncology
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-395126165
+  region: Bristol
+  timestamp: '2026-08-12T17:18:18Z'
+  trust_id: trust-006
+  visit_id: vst-fa3ac733
+  waiting_time_minutes: 216
+- admission_flag: 0
+  department: Pediatrics
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-538417935
+  region: Birmingham
+  timestamp: '2026-08-12T12:44:18Z'
+  trust_id: trust-003
+  visit_id: vst-d08de638
+  waiting_time_minutes: 209
+- admission_flag: 0
+  department: Cardiology
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-937136848
+  region: Manchester
+  timestamp: '2026-08-12T18:01:18Z'
+  trust_id: trust-002
+  visit_id: vst-5d65e11e
+  waiting_time_minutes: 94
+- admission_flag: 1
+  department: Orthopedics
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-253329720
+  region: Birmingham
+  timestamp: '2026-08-12T14:51:18Z'
+  trust_id: trust-003
+  visit_id: vst-17761e7f
+  waiting_time_minutes: 250
+- admission_flag: 0
+  department: Oncology
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-904065382
+  region: Birmingham
+  timestamp: '2026-08-12T15:43:18Z'
+  trust_id: trust-003
+  visit_id: vst-82de57b6
+  waiting_time_minutes: 137
+- admission_flag: 0
+  department: Orthopedics
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-305555370
+  region: London
+  timestamp: '2026-08-12T13:42:18Z'
+  trust_id: trust-001
+  visit_id: vst-08fcbec8
+  waiting_time_minutes: 40
+- admission_flag: 1
+  department: Cardiology
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-112562492
+  region: London
+  timestamp: '2026-08-12T00:21:18Z'
+  trust_id: trust-001
+  visit_id: vst-38d0e784
+  waiting_time_minutes: 219
+- admission_flag: 0
+  department: Oncology
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-948846396
+  region: Glasgow
+  timestamp: '2026-08-12T06:27:18Z'
+  trust_id: trust-004
+  visit_id: vst-dd99e32a
+  waiting_time_minutes: 88
+- admission_flag: 0
+  department: Pediatrics
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-530385790
+  region: Bristol
+  timestamp: '2026-08-12T15:09:18Z'
+  trust_id: trust-006
+  visit_id: vst-c9feb5c8
+  waiting_time_minutes: 94
+- admission_flag: 0
+  department: General_Surgery
+  nhs_trust: University Hospitals Bristol
+  patient_id: nhs-888927528
+  region: Bristol
+  timestamp: '2026-08-12T21:24:18Z'
+  trust_id: trust-006
+  visit_id: vst-4fc6f600
+  waiting_time_minutes: 241
+- admission_flag: 1
+  department: General_Surgery
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-144270806
+  region: Birmingham
+  timestamp: '2026-08-12T18:32:18Z'
+  trust_id: trust-003
+  visit_id: vst-497d02b1
+  waiting_time_minutes: 168
+- admission_flag: 1
+  department: Orthopedics
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-603123284
+  region: London
+  timestamp: '2026-08-12T15:30:18Z'
+  trust_id: trust-001
+  visit_id: vst-7cc0f9d4
+  waiting_time_minutes: 17
+- admission_flag: 1
+  department: A&E
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-395262669
+  region: Glasgow
+  timestamp: '2026-08-12T19:14:18Z'
+  trust_id: trust-004
+  visit_id: vst-6a077cd6
+  waiting_time_minutes: 234
+- admission_flag: 1
+  department: Cardiology
+  nhs_trust: University Hospitals Birmingham
+  patient_id: nhs-105262106
+  region: Birmingham
+  timestamp: '2026-08-12T04:30:18Z'
+  trust_id: trust-003
+  visit_id: vst-cc73fb03
+  waiting_time_minutes: 291
+- admission_flag: 0
+  department: General_Surgery
+  nhs_trust: Leeds Teaching Hospitals NHS Trust
+  patient_id: nhs-660009584
+  region: Leeds
+  timestamp: '2026-08-12T01:18:18Z'
+  trust_id: trust-005
+  visit_id: vst-a673930b
+  waiting_time_minutes: 77
+- admission_flag: 1
+  department: Pediatrics
+  nhs_trust: Barts Health NHS Trust
+  patient_id: nhs-966859828
+  region: London
+  timestamp: '2026-08-12T16:45:18Z'
+  trust_id: trust-001
+  visit_id: vst-d7425d95
+  waiting_time_minutes: 328
+- admission_flag: 1
+  department: Orthopedics
+  nhs_trust: Manchester University NHS Foundation
+  patient_id: nhs-772258505
+  region: Manchester
+  timestamp: '2026-08-12T07:30:18Z'
+  trust_id: trust-002
+  visit_id: vst-4002eeca
+  waiting_time_minutes: 165
+- admission_flag: 0
+  department: Oncology
+  nhs_trust: NHS Greater Glasgow and Clyde
+  patient_id: nhs-553152450
+  region: Glasgow
+  timestamp: '2026-08-12T08:38:18Z'
+  trust_id: trust-004
+  visit_id: vst-fb659dc7
+  waiting_time_minutes: 157
